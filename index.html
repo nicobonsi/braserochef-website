@@ -3,331 +3,696 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BraseroChef — Générateur de Gourmandise et de Convivialité</title>
-  <meta name="description" content="BraseroChef est la Rolls des braseros. Conçu pour les amoureux de la bonne cuisine et les amateurs de design raffiné. Livraison France & Europe." />
-  <link rel="icon" type="image/png" href="images/braserochef-logo.png" />
+  <title>BraseroChef - Une Cuisine Extérieure Gourmande et Conviviale</title>
+  <meta name="description" content="Brasero-Chef — BraseroChef est la Rolls des braseros. Conçu pour les amoureux de la bonne cuisine et les amateurs de design raffiné." />
+  <link rel="icon" href="images/braserochef-logo.png" type="image/png" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+  <style>
+    .swiper-pagination-bullets.swiper-pagination-horizontal { width: auto; }
+  </style>
+
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ── Header ──────────────────────────────────────────────── -->
-  <header>
-    <a class="logo" href="#"><img src="images/braserochef-logo.png" alt="BraseroChef" /></a>
-
-    <nav>
-      <a href="#photos">Photos</a>
-      <a href="#polyvalence">Polyvalence</a>
-      <a href="#fonctionnalites">Fonctionnalités</a>
-      <a href="#caracteristiques">Caractéristiques</a>
-      <a href="#avis">Avis</a>
-      <a href="#inscrire" class="cta">S'inscrire</a>
-      <img src="images/lang-fr_1lang-fr.png" alt="FR" class="lang-flag" />
-    </nav>
-  </header>
-
-  <!-- ── Hero ────────────────────────────────────────────────── -->
-  <section class="hero">
-    <h1>BraseroChef</h1>
-    <p class="tagline">Générateur de Gourmandise et de Convivialité</p>
-    <p class="hero-description">
-      Ce Brasero est la Rolls des Brasero. Il a été conçu pour satisfaire les amoureux de la bonne cuisine
-      ainsi que les amateurs de design raffiné.
-    </p>
-  </section>
-
-  <!-- ── Photos Gallery ──────────────────────────────────────── -->
-  <section id="photos">
-    <div class="gallery-grid">
-      <img src="images/braserochef-photo-01.jpg" alt="BraseroChef photo 1" loading="lazy" />
-      <img src="images/braserochef-photo-09.jpg" alt="BraseroChef photo 2" loading="lazy" />
-      <img src="images/braserochef-photo-11.jpg" alt="BraseroChef photo 3" loading="lazy" />
-      <img src="images/braserochef-photo-10.jpg" alt="BraseroChef photo 4" loading="lazy" />
-      <img src="images/braserochef-photo-02.jpg" alt="BraseroChef photo 5" loading="lazy" />
-      <img src="images/braserochef-photo-03.jpg" alt="BraseroChef photo 6" loading="lazy" />
-      <img src="images/braserochef-photo-07.jpg" alt="BraseroChef photo 7" loading="lazy" />
-      <img src="images/braserochef-photo-08.jpg" alt="BraseroChef photo 8" loading="lazy" />
-      <img src="images/br-ai_braserochef_photos-studio-produit.jpg" alt="BraseroChef studio" loading="lazy" />
-    </div>
-  </section>
-
-  <!-- ── Polyvalence ─────────────────────────────────────────── -->
-  <section id="polyvalence">
-    <div class="section-header">
-      <h2>Cuisson Polyvalente</h2>
-      <div class="section-divider"></div>
-      <p>
-        Le brasero est un outil de cuisson extrêmement polyvalent, permettant de réaliser
-        une multitude de préparations culinaires.
-      </p>
-    </div>
-
-    <div class="poly-intro" style="max-width:1200px; margin:0 auto 56px;">
-      <div class="poly-intro-text">
-        <h3>Toutes les techniques de cuisson</h3>
-        <ul>
-          <li>Grillades de viandes et légumes — conservation des saveurs</li>
-          <li>Rôtissage et mijotage avec une chaleur homogène</li>
-          <li>Fumage pour une saveur authentique et unique</li>
-          <li>Surface XXL — cuisinez de grandes quantités simultanément</li>
-          <li>Cuisson en extérieur pour des moments conviviaux inoubliables</li>
-        </ul>
-      </div>
-      <div>
-        <img src="images/braserochef-polyvalence-01.jpg" alt="Polyvalence BraseroChef"
-             style="border-radius:4px; width:100%; aspect-ratio:4/3; object-fit:cover;" />
+  <!-- ── Navigation ──────────────────────────────────────────── -->
+  <div class="navigation-full-wrapper">
+    <div class="navigation-2">
+      <div class="navigation-container">
+        <div class="navigation-link-wrapper">
+          <button class="menu-button-2" id="menuToggle" aria-label="Menu">
+            <div class="icon-2"></div>
+          </button>
+          <a href="#" class="logo-link-large-2">
+            <img src="images/braserochef-logo.png" loading="lazy" alt="BraseroChef" />
+          </a>
+          <nav class="navigation-menu" id="navMenu" role="navigation">
+            <a href="#section-brasero"        class="navigation-link">Photos</a>
+            <a href="#section-polyvalence"    class="navigation-link">Polyvalence</a>
+            <a href="#section-fonctions"      class="navigation-link">Fonctionnalités</a>
+            <a href="#section-caracteristiques" class="navigation-link">Caractéristiques</a>
+            <a href="#section-avis"           class="navigation-link">Avis</a>
+            <a href="#section-cta"            class="navigation-link">S'inscrire</a>
+            <div class="bloc-lang-mobile">
+              <img src="images/lang-fr_1lang-fr.png" loading="lazy" alt="FR" />
+              <div>FR</div>
+            </div>
+          </nav>
+        </div>
+        <img src="images/lang-fr_1lang-fr.png" loading="lazy" alt="FR" class="lang-flag" />
       </div>
     </div>
+  </div>
 
-    <div class="poly-grid" style="max-width:1200px; margin:0 auto;">
-      <div class="poly-card">
-        <img src="images/braserochef-polyvalence-02.jpg" alt="Grillades" loading="lazy" />
-        <h3>Grillades</h3>
-        <p>Saisissez vos viandes et légumes à la perfection tout en préservant les saveurs naturelles.</p>
-      </div>
-      <div class="poly-card">
-        <img src="images/braserochef-polyvalence-04.jpg" alt="Mijotage" loading="lazy" />
-        <h3>Mijotage &amp; Rôtissage</h3>
-        <p>Diffusion de chaleur homogène idéale pour des plats mijotés ou rôtis savoureux.</p>
-      </div>
-      <div class="poly-card">
-        <img src="images/braserochef-polyvalence-05.jpg" alt="Fumage" loading="lazy" />
-        <h3>Fumage</h3>
-        <p>Fumez vos aliments pour leur conférer une saveur authentique et unique.</p>
-      </div>
-      <div class="poly-card" style="display:none;"><!-- placeholder for 4th image --></div>
-      <div class="poly-card">
-        <img src="images/braserochef-polyvalence-06.jpg" alt="Convivialité" loading="lazy" />
-        <h3>Convivialité</h3>
-        <p>Partagez des moments inoubliables autour du BraseroChef avec famille et amis.</p>
+  <!-- ── Hero Banner ─────────────────────────────────────────── -->
+  <div class="div-block-82">
+    <div class="div-block-83">
+      <h1 class="heading">BraseroChef</h1>
+      <div class="text-block-5">Générateur de Gourmandise et de Convivialité</div>
+    </div>
+  </div>
+
+  <!-- Mobile-only hero text (shown on small screens where overlay is hidden) -->
+  <div class="section cc-hide-on-desktop">
+    <div class="wrap">
+      <div class="bloc-text-mobile-hero">
+        <h1 class="heading cc-mobile">BraseroChef</h1>
+        <div class="text-block-5 mobile-text">Générateur de Gourmandise et de Convivialité</div>
       </div>
     </div>
-  </section>
+  </div>
 
-  <!-- ── Fonctionnalités ─────────────────────────────────────── -->
-  <section id="fonctionnalites">
-    <div class="section-header">
-      <h2>Fonctionnalités</h2>
-      <div class="section-divider"></div>
-      <p>Conçu pour durer des générations avec un entretien minimal, le BraseroChef intègre des fonctionnalités
-         pensées pour simplifier votre expérience culinaire en extérieur.</p>
-    </div>
+  <!-- ── Section Photos + Description ───────────────────────── -->
+  <div id="section-brasero" class="section cc-pad100">
+    <div class="wrap">
+      <div class="grid">
 
-    <div class="features-grid">
-      <div class="feature-card">
-        <img src="images/braserochef_fonctionnalite-surface.jpg" alt="Surface de cuisson XXL" loading="lazy" />
-        <h3>Surface de cuisson XXL</h3>
-        <p>Plaque de 80×80 cm permettant de cuisiner de grandes quantités simultanément pour tous vos convives.</p>
-      </div>
-      <div class="feature-card">
-        <img src="images/braserochef_fonctionnalite-plaque-acier.jpg" alt="Plaque acier 10mm" loading="lazy" />
-        <h3>Plaque en acier noir 10mm</h3>
-        <p>Une plaque d'acier noir de 10mm d'épaisseur pour une dissipation optimale de la chaleur et une cuisson parfaite.</p>
-      </div>
-      <div class="feature-card">
-        <img src="images/braserochef_fonctionnalite-recuperateur-cendres.jpg" alt="Récupérateur de cendres" loading="lazy" />
-        <h3>Récupérateur de cendres</h3>
-        <p>Système de récupération des cendres pour un nettoyage facile et rapide après chaque utilisation.</p>
-      </div>
-      <div class="feature-card">
-        <img src="images/braserochef_fonctionnalite-cuve-aere.jpg" alt="Cuve aérée" loading="lazy" />
-        <h3>Cuve aérée</h3>
-        <p>Conception aérée de la cuve pour un flux d'air optimisé assurant une combustion efficace et régulière.</p>
-      </div>
-      <div class="feature-card">
-        <img src="images/braserochef_fonctionnalite-grille.jpg" alt="Grille réglable" loading="lazy" />
-        <h3>Grille réglable sur 3 niveaux</h3>
-        <p>Grille de cuisson ajustable en hauteur sur 3 niveaux — une innovation unique sur le marché.</p>
-      </div>
-    </div>
-  </section>
+        <!-- Left: photo carousel -->
+        <div class="bloc-slider">
+          <div class="slider-main_product">
+            <div class="swiper-prod">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-01.jpg" loading="lazy" alt="BraseroChef photo 1" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-09.jpg" loading="lazy" alt="BraseroChef photo 2" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-11.jpg" loading="lazy" alt="BraseroChef photo 3" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-10.jpg" loading="lazy" alt="BraseroChef photo 4" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-02.jpg" loading="lazy" alt="BraseroChef photo 5" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-03.jpg" loading="lazy" alt="BraseroChef photo 6" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-07.jpg" loading="lazy" alt="BraseroChef photo 7" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-photo-08.jpg" loading="lazy" alt="BraseroChef photo 8" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/br-ai_braserochef_photos-studio-produit.jpg" loading="lazy" alt="BraseroChef studio" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- scrollbar -->
+            <div class="slider-main_bottom-wrapper is-slider-prod">
+              <div class="swiper-drag-wrapper is-slider-main">
+                <div class="swiper-drag is-slider-main"></div>
+              </div>
+            </div>
+            <!-- arrows -->
+            <a href="#" class="slider-main_arrow swiper-prev-prod">
+              <div class="slider-main_button-icon-2 is-reversed">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 29.541 22.323">
+                  <g transform="translate(0 1.014)">
+                    <path d="M115.445,20.633l9.311-10.148L115.445.338" transform="translate(-97.25 -0.338)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></path>
+                    <line x1="27.506" transform="translate(0 10.148)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></line>
+                  </g>
+                </svg>
+              </div>
+            </a>
+            <a href="#" class="slider-main_arrow swiper-next-prod">
+              <div class="slider-main_button-icon-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 29.541 22.323">
+                  <g transform="translate(0 1.014)">
+                    <path d="M115.445,20.633l9.311-10.148L115.445.338" transform="translate(-97.25 -0.338)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></path>
+                    <line x1="27.506" transform="translate(0 10.148)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></line>
+                  </g>
+                </svg>
+              </div>
+            </a>
+          </div>
+        </div>
 
-  <!-- ── Caractéristiques ─────────────────────────────────────── -->
-  <section id="caracteristiques">
-    <div class="section-header">
-      <h2>Caractéristiques</h2>
-      <div class="section-divider"></div>
-      <p>Des spécifications techniques conçues pour l'exigence et la durabilité.</p>
-    </div>
-
-    <div class="specs-wrapper">
-      <div>
-        <table class="specs-table">
-          <tbody>
-            <tr><td>Dimensions</td><td>80 × 80 × 105 cm</td></tr>
-            <tr><td>Matériaux</td><td>Acier, Corten</td></tr>
-            <tr><td>Poids du colis</td><td>145 kg</td></tr>
-            <tr><td>Dimensions de la plaque</td><td>80 × 80 cm</td></tr>
-            <tr><td>Poids de la plaque</td><td>50 kg</td></tr>
-            <tr><td>Poids total</td><td>102 kg</td></tr>
-            <tr><td>Volume de stockage</td><td>0,12 m³</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div>
-        <div class="specs-accessories">
-          <h3>Accessoires inclus</h3>
+        <!-- Right: description text -->
+        <div class="bloc-text-colonne">
+          <p>Ce Brasero est la Rolls des Brasero. Il a été conçu pour satisfaire les amoureux de la bonne cuisine ainsi que les amateurs de design raffiné. Il sera au centre de votre extérieur où familles et amis se réuniront pour passer des moments de convivialité inoubliables. Il est construit pour durer des générations avec un entretien minimum.</p>
+          <p>Le BraseroChef a une cuve aérée pour un flux d'air optimisé et un récupérateur de cendres pour un nettoyage facile et rapide. La plaque supérieure en acier noir de 10mm permet une dissipation de la chaleur optimal avec une surface de cuisson supérieure à tous ses confrères.</p>
+          <p>Nos ingénieurs français ont développé le BraseroChef pour un stockage facile en période d'inactivité (dans une maison secondaire par example) et ne prendra que 30 minutes à démonter.</p>
+          <p>Ce BraseroChef vous est livré avec tous les accessoires nécessaires :</p>
           <ul>
             <li>Grille de cuisson réglable en hauteur (unique sur le marché)</li>
-            <li>Deux spatules de cuisson XXL surdimensionnées</li>
-            <li>Housse de protection toutes saisons</li>
-            <li>Planches de service XL et XXL</li>
+            <li>Lot de deux spatule de cuisson XXL</li>
+            <li>Bâche épaisse pour protéger contre les intempéries</li>
+            <li>Planche de service XL et XXL pour organiser votre espace de cuisson</li>
           </ul>
         </div>
 
-        <div class="specs-accessories" style="margin-top:32px;">
-          <h3>Points forts</h3>
-          <ul>
-            <li>Conçu pour durer des générations</li>
-            <li>Entretien minimal</li>
-            <li>Démontage en 30 minutes pour rangement</li>
-            <li>Conçu et fabriqué en France</li>
-            <li>Livraison France &amp; Europe</li>
-          </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Polyvalence ─────────────────────────────────────────── -->
+  <div id="section-polyvalence" class="section cc-pad100">
+    <div class="wrap">
+      <div class="grid-2">
+
+        <!-- Left: text -->
+        <div class="bloc-text-colonne">
+          <h2 class="cc-pad0">Cuisson Polyvalente</h2>
+          <p>Le brasero est un outil de cuisson extrêmement polyvalent, permettant de réaliser une multitude de préparations culinaires. Grâce à sa conception, il est possible de faire griller des viandes et des légumes, tout en conservant leurs saveurs. Il permet également de rôtir et mijoter des plats délicieux, en répartissant la chaleur de manière homogène. Enfin, le brasero offre l'opportunité de fumer les aliments, leur conférant ainsi une saveur unique et authentique.</p>
+        </div>
+
+        <!-- Right: polyvalence carousel -->
+        <div class="bloc-slider">
+          <div class="slider-main_product" id="slider-polyvalence">
+            <div class="swiper-prod">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-polyvalence-01.jpg" loading="lazy" alt="Polyvalence 1" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-polyvalence-02.jpg" loading="lazy" alt="Polyvalence 2" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-polyvalence-04.jpg" loading="lazy" alt="Polyvalence 4" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-polyvalence-05.jpg" loading="lazy" alt="Polyvalence 5" />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="slider-main_review">
+                    <img src="images/braserochef-polyvalence-06.jpg" loading="lazy" alt="Polyvalence 6" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="slider-main_bottom-wrapper is-slider-prod">
+              <div class="swiper-drag-wrapper is-slider-main">
+                <div class="swiper-drag is-slider-main"></div>
+              </div>
+            </div>
+            <a href="#" class="slider-main_arrow swiper-prev-prod">
+              <div class="slider-main_button-icon-2 is-reversed">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 29.541 22.323">
+                  <g transform="translate(0 1.014)">
+                    <path d="M115.445,20.633l9.311-10.148L115.445.338" transform="translate(-97.25 -0.338)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></path>
+                    <line x1="27.506" transform="translate(0 10.148)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></line>
+                  </g>
+                </svg>
+              </div>
+            </a>
+            <a href="#" class="slider-main_arrow swiper-next-prod">
+              <div class="slider-main_button-icon-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 29.541 22.323">
+                  <g transform="translate(0 1.014)">
+                    <path d="M115.445,20.633l9.311-10.148L115.445.338" transform="translate(-97.25 -0.338)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></path>
+                    <line x1="27.506" transform="translate(0 10.148)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></line>
+                  </g>
+                </svg>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Fonctionnalités ─────────────────────────────────────── -->
+  <div id="section-fonctions" class="section cc-pad100">
+    <div class="wrap">
+      <div class="bloc-text cc-subtitle-h2" style="margin-bottom:40px;">
+        <h2 class="cc-pad0">Fonctionnalités</h2>
+      </div>
+      <div class="div-block-92">
+        <div class="bloc-item-fonction">
+          <img src="images/braserochef_fonctionnalite-surface.jpg" loading="lazy" alt="Surface de cuisson XXL" />
+          <div class="text-fonctions">Surface de cuisson XXL</div>
+        </div>
+        <div class="bloc-item-fonction">
+          <img src="images/braserochef_fonctionnalite-plaque-acier.jpg" loading="lazy" alt="Plaque acier 10mm" />
+          <div class="text-fonctions">Plaque en acier noir de 10mm pour une dissipation optimale de la chaleur</div>
+        </div>
+        <div class="bloc-item-fonction">
+          <img src="images/braserochef_fonctionnalite-recuperateur-cendres.jpg" loading="lazy" alt="Récupérateur de cendres" />
+          <div class="text-fonctions">Récupérateur de cendres pour un nettoyage facile et rapide</div>
+        </div>
+        <div class="bloc-item-fonction">
+          <img src="images/braserochef_fonctionnalite-cuve-aere.jpg" loading="lazy" alt="Cuve aérée" />
+          <div class="text-fonctions">Cuve aérée pour un flux d'air optimisé</div>
+        </div>
+        <div class="bloc-item-fonction">
+          <img src="images/braserochef_fonctionnalite-grille.jpg" loading="lazy" alt="Grille réglable" />
+          <div class="text-fonctions">Grille de cuisson réglable sur 3 niveaux</div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+
+  <!-- ── Caractéristiques ─────────────────────────────────────── -->
+  <div id="section-caracteristiques" class="section cc-pad100">
+    <div class="wrap">
+      <div class="bloc-text" style="margin-bottom:30px;">
+        <h2>Caractéristiques</h2>
+      </div>
+      <div class="div-block-87">
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Dimensions</div>
+          <div class="text_caract_description">80 x 80 x 105 cm</div>
+        </div>
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Matériaux</div>
+          <div class="text_caract_description">Acier, Corten</div>
+        </div>
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Poids du colis</div>
+          <div class="text_caract_description">145 kg</div>
+        </div>
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Dimensions de la plaque</div>
+          <div class="text_caract_description">80 x 80 cm</div>
+        </div>
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Poids de la plaque</div>
+          <div class="text_caract_description">50 kg</div>
+        </div>
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Poids total</div>
+          <div class="text_caract_description">102 kg</div>
+        </div>
+        <div class="bloc_caract-item">
+          <div class="text_caract_name">Capacité de stockage</div>
+          <div class="text_caract_description">0,12 m³</div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ── Avis ────────────────────────────────────────────────── -->
-  <section id="avis">
-    <div class="section-header">
-      <h2>Ce qu'en pensent nos utilisateurs</h2>
-      <div class="section-divider"></div>
-    </div>
-
-    <div class="reviews-grid">
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Le BraseroChef a transformé nos soirées en plein air ! Design élégant et fonctionnel, c'est l'élément clé de nos réunions conviviales entre amis."</blockquote>
-        <cite>Jean-Pierre H.</cite>
+  <div id="section-avis" class="section cc-pad100">
+    <div class="wrap">
+      <div class="bloc-text" style="margin-bottom:40px;">
+        <h2 class="heading-3">Ce qu'en pensent nos utilisateurs</h2>
       </div>
+      <div class="slider-main_component">
+        <div class="swiper is-slider-recette">
+          <div class="swiper-wrapper is-slider-recette">
 
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"C'est un véritable bijou pour notre jardin. Finition de qualité et chauffe rapidement, parfait pour nos soirées d'été."</blockquote>
-        <cite>Sophie D.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Ce brasero allie beauté et praticité. Idéal pour cuisiner et se réchauffer, il est devenu notre pièce maîtresse pour nos repas en extérieur !"</blockquote>
-        <cite>Martin L.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Polyvalent et esthétique, le BraseroChef est un excellent investissement pour notre famille. On adore partager des repas autour de ce brasero ! Je recommande sans hésiter !"</blockquote>
-        <cite>Claire B.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Ce merveilleux bijou est devenu le compagnon parfait pour nos apéros entre amis. Design, chaleur et convivialité, que demander de plus ?"</blockquote>
-        <cite>Éric P.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"La qualité de finition du BraseroChef est impressionnante. Il résiste aux intempéries et conserve son aspect neuf après plusieurs utilisations."</blockquote>
-        <cite>Nathalie Z.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Tout y passe ! Viandes, légumes, poissons, fruits de mers. Et surtout on peut faire cuire beaucoup de choses en même temps ! juste parfait."</blockquote>
-        <cite>Mathieu S.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Un très bon investissement ! Depuis que nous l'avons, tous nos amis veulent organiser leurs anniversaires dans notre jardin !"</blockquote>
-        <cite>Julie L.</cite>
-      </div>
-
-      <div class="review-card">
-        <div class="review-stars">★★★★★</div>
-        <blockquote>"Rapport qualité prix impressionnant. Très sérieux. Merci à toute l'équipe."</blockquote>
-        <cite>Marc-Olivier Q.</cite>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ── S'inscrire / Contact ─────────────────────────────────── -->
-  <section id="inscrire">
-    <div class="section-header">
-      <h2>Restons en contact</h2>
-      <div class="section-divider"></div>
-    </div>
-
-    <div class="contact-wrapper">
-      <!-- Newsletter / inscription form -->
-      <div class="contact-block">
-        <h3>S'inscrire</h3>
-        <p>
-          Complétez le formulaire ci-dessous pour recevoir la future documentation, les futures démonstrations
-          ainsi que pour être au courant de l'ouverture des ventes publiques sur notre site.
-        </p>
-        <form class="form-group" action="#" method="post">
-          <input type="text" name="prenom" placeholder="Prénom" required />
-          <input type="text" name="nom" placeholder="Nom" required />
-          <input type="email" name="email" placeholder="Adresse e-mail" required />
-          <button type="submit" class="btn">S'inscrire</button>
-        </form>
-      </div>
-
-      <!-- Contact options -->
-      <div class="contact-block">
-        <h3>Une Question ?</h3>
-        <p>
-          Notre équipe est disponible pour répondre à toutes vos questions concernant le BraseroChef.
-          Choisissez votre moyen de contact préféré.
-        </p>
-        <div class="contact-options">
-          <div class="contact-option">
-            <img src="images/icon-chat_1icon-chat.png" alt="Messagerie" />
-            <div class="contact-option-text">
-              <strong>Messagerie</strong>
-              <span>Contactez-nous sur la Messagerie — bouton en bas à droite</span>
+            <!-- Review 1 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">"Le BraseroChef a transformé nos soirées en plein air ! Design élégant et fonctionnel, c'est l'élément clé de nos réunions conviviales entre amis."</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text_avis-nom">Jean-Pierre H.</div>
+                </div>
+              </div>
             </div>
-          </div>
-          <div class="contact-option">
-            <img src="images/icon-formulaire-email_1icon-formulaire-email.png" alt="Formulaire" />
-            <div class="contact-option-text">
-              <strong>Formulaire de contact</strong>
-              <span>Envoyez-nous un message via notre formulaire</span>
+
+            <!-- Review 2 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">C'est un véritable bijou pour notre jardin. Finition de qualité et chauffe rapidement, parfait pour nos soirées d'été.</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Sophie D.</div>
+                </div>
+              </div>
             </div>
+
+            <!-- Review 3 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">Ce brasero allie beauté et praticité. Idéal pour cuisiner et se réchauffer, il est devenu notre pièce maîtresse pour nos repas en extérieur !</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Martin L.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">Polyvalent et esthétique, le BraseroChef est un excellent investissement pour notre famille. On adore partager des repas autour de ce brasero ! Je recommande sans hésiter !</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Claire B.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">Ce merveilleux bijou est devenu le compagnon parfait pour nos apéros entre amis. Design, chaleur et convivialité, que demander de plus ?</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Éric P.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">La qualité de finition du BraseroChef est impressionnante. Il résiste aux intempéries et conserve son aspect neuf après plusieurs utilisations.</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Nathalie Z.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 7 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">Tout y passe ! Viandes, légumes, poissons, fruits de mers. Et surtout on peut faire cuire beaucoup de choses en même temps ! juste parfait.</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Mathieu S.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 8 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">Un très bon investissement ! Depuis que nous l'avons, tous nos amis veulent organiser leurs anniversaires dans notre jardin !</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Julie L.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 9 -->
+            <div class="swiper-slide is-slider-review">
+              <div class="slider-main_review" style="background:#fff; padding:20px; border-radius:4px; box-shadow:0 2px 8px rgba(0,0,0,.07);">
+                <div class="wrap_stars_home_reviews">
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                  <div class="icon_star_home_review"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M11.9999 15.8196L7.5098 18.5619L8.73049 13.4439L4.73535 10.0216L9.97945 9.6015L11.9999 4.74316L14.0204 9.6015L19.2653 10.0216L15.2694 13.4439L16.4901 18.5619L11.9999 15.8196Z" fill="currentcolor"/></svg></div>
+                </div>
+                <p class="text_avis">Rapport qualité prix impressionnant. Très sérieux. Merci à toute l'équipe.</p>
+                <div class="wrap_avatar_home_reviews">
+                  <div class="text-xs">Marc-Olivier Q.</div>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /swiper-wrapper -->
+        </div><!-- /swiper -->
+
+        <!-- Review slider controls -->
+        <div class="slider-main_bottom-wrapper is-slider-review">
+          <div class="swiper-drag-wrapper is-slider-main">
+            <div class="swiper-drag is-slider-main"></div>
           </div>
+        </div>
+        <a href="#" class="slider-main_arrow swiper-prev">
+          <div class="slider-main_button-icon-2 is-reversed">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 29.541 22.323">
+              <g transform="translate(0 1.014)">
+                <path d="M115.445,20.633l9.311-10.148L115.445.338" transform="translate(-97.25 -0.338)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></path>
+                <line x1="27.506" transform="translate(0 10.148)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></line>
+              </g>
+            </svg>
+          </div>
+        </a>
+        <a href="#" class="slider-main_arrow swiper-next">
+          <div class="slider-main_button-icon-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 29.541 22.323">
+              <g transform="translate(0 1.014)">
+                <path d="M115.445,20.633l9.311-10.148L115.445.338" transform="translate(-97.25 -0.338)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></path>
+                <line x1="27.506" transform="translate(0 10.148)" fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3"></line>
+              </g>
+            </svg>
+          </div>
+        </a>
+      </div><!-- /slider-main_component -->
+    </div>
+  </div>
+
+  <!-- ── CTA / S'inscrire ─────────────────────────────────────── -->
+  <div id="section-cta" class="section cc-pad100">
+    <div class="wrap cc-bloc-cta">
+      <div class="div-block-86">
+        <h2 class="heading-2">Restons en contact</h2>
+        <div class="text-block-7">
+          <p>Complétez le formulaire ci-dessous pour recevoir la future documentation, les futures démonstrations ainsi que pour être au courant de l'ouverture des ventes publiques sur notre site.</p>
+        </div>
+        <div class="html-embed">
+          <form class="bc-form" action="#" method="post">
+            <input type="text"  name="prenom" placeholder="Prénom" required />
+            <input type="text"  name="nom"    placeholder="Nom" required />
+            <input type="email" name="email"  placeholder="Adresse e-mail" required />
+            <button type="submit" class="bc-btn">S'inscrire</button>
+          </form>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+
+  <!-- ── Footer band ──────────────────────────────────────────── -->
+  <div class="section_band-footer">
+    <div class="wrap_footer_contact">
+      <div class="grid_footer_contact">
+
+        <div class="div_footer_contact">
+          <div class="icon_footer_contact">
+            <svg version="1.0" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 80 50">
+              <g><path d="M51.5,27.6V30h-0.2c-1.4,0-2.5,1.2-2.5,2.6v7.5c0,1.4,1.1,2.6,2.5,2.6H64c1.4,0,2.5-1.2,2.5-2.6v-7.5c0-1.4-1.1-2.6-2.5-2.6h-0.2v-2.4c0-2.9-2.8-5.3-6.2-5.3S51.5,24.6,51.5,27.6z M64.8,32.6v7.5c0,0.5-0.4,0.9-0.8,0.9H51.4c-0.5,0-0.8-0.4-0.8-0.9v-7.5c0-0.5,0.4-0.9,0.8-0.9h1H63h1C64.5,31.7,64.8,32.1,64.8,32.6z M62.1,27.6V30h-8.9v-2.4c0-2,2-3.6,4.5-3.6S62.1,25.6,62.1,27.6z"/><path d="M71.8,0H8.2C6.4,0,5,1.5,5,3.2V16v30.8C5,48.5,6.4,50,8.2,50h63.7c1.8,0,3.2-1.5,3.2-3.2V16V3.2C75,1.5,73.6,0,71.8,0z M8.2,2.6h63.7c0.4,0,0.6,0.3,0.6,0.7v11.4H7.5V3.2C7.5,2.9,7.8,2.6,8.2,2.6z M71.8,47.4H8.2c-0.4,0-0.6-0.3-0.6-0.7V17.3h64.9v29.5C72.5,47.1,72.2,47.4,71.8,47.4z"/><path d="M35.3,37.6H17.7c-0.7,0-1.3,0.6-1.3,1.3c0,0.7,0.6,1.3,1.3,1.3h17.6c0.7,0,1.3-0.6,1.3-1.3C36.6,38.1,36,37.6,35.3,37.6z"/></g>
+            </svg>
+          </div>
+          <div class="div_footer_contact_bloc-text">
+            <div class="text-small cc-footer-arg">paiement sécurisé</div>
+            <div class="text-xs">Visa, MasterCard, AmEx, PayPal</div>
+          </div>
+        </div>
+
+        <div class="div_footer_contact">
+          <div class="icon_footer_contact">
+            <svg version="1.0" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 80 50">
+              <g><path d="M65.2,4.4c-1.4-1.1-2.9-2.2-4.4-3.4l0,0c-0.1-0.1-0.2-0.1-0.3-0.2c-0.1-0.1-0.2-0.1-0.3-0.2c-0.1,0-0.2-0.1-0.2-0.1c-0.3-0.1-0.6-0.2-0.9-0.3c-0.4-0.1-0.8-0.1-1.2-0.1H5.9c-2,0-3.6,1.6-3.6,3.6v34.5c0,2,1.6,3.6,3.6,3.6h4.4c0.3,4.9,4.3,8.8,9.2,8.8c4.9,0,9-3.9,9.2-8.8h23.8c0.3,4.9,4.3,8.8,9.2,8.8c4.9,0,9-3.9,9.2-8.8h3.2c2,0,3.6-1.6,3.6-3.6V23.3V22C77.8,13.9,72.5,9.9,65.2,4.4z M74.8,21.9H60.2c-0.4,0-0.7-0.3-0.7-0.7V3.7c1.4,1.1,2.7,2.1,4,3.1C70.3,11.9,74.8,15.3,74.8,21.9z M19.5,47.4c-3.5,0-6.3-2.8-6.3-6.3c0-0.3,0-0.5,0.1-0.8c0.4-3.2,3.1-5.5,6.3-5.5c3.2,0,5.9,2.4,6.3,5.5c0,0.3,0.1,0.5,0.1,0.8C25.8,44.5,23,47.4,19.5,47.4z M61.7,47.4c-3.5,0-6.3-2.8-6.3-6.3c0-0.3,0-0.5,0.1-0.8c0.4-3.2,3.1-5.5,6.3-5.5s5.9,2.4,6.3,5.5c0,0.3,0.1,0.5,0.1,0.8C68.1,44.5,65.2,47.4,61.7,47.4z M74.1,38.6h-3.5c-1.1-4-4.7-6.8-8.9-6.8s-7.9,2.9-8.9,6.8H28.4c-1.1-4-4.7-6.8-8.9-6.8c-4.2,0-7.9,2.9-8.9,6.8H5.9c-0.4,0-0.7-0.3-0.7-0.7V3.4c0-0.4,0.3-0.7,0.7-0.7h50.7v18.5c0,2,1.6,3.6,3.6,3.6h14.7v13.1C74.8,38.3,74.5,38.6,74.1,38.6z"/></g>
+            </svg>
+          </div>
+          <div class="div_footer_contact_bloc-text">
+            <div class="text-small cc-footer-arg">livraison spéciale</div>
+            <div class="text-xs">en France et Europe</div>
+          </div>
+        </div>
+
+        <div class="div_footer_contact">
+          <div class="icon_footer_contact">
+            <svg version="1.0" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 80 50">
+              <path d="M77.3,44.5c-0.9-4-3.2-7.7-6.4-10.3c-2-1.6-4.3-2.8-6.8-3.5c3.3-1.7,5.5-5.2,5.5-9.1c0-5.7-4.6-10.3-10.3-10.3c-5.7,0-10.3,4.6-10.3,10.3c0,3.9,2.2,7.4,5.5,9.1c-2.8,0.7-5.3,2.1-7.5,4.1c-3.6-3.4-8-5.6-12.7-6.6c5.4-2.2,9.2-7.4,9.2-13.6C43.4,6.6,36.8,0,28.7,0S14.1,6.6,14.1,14.6c0,6.2,3.8,11.5,9.3,13.6c-4.2,0.9-8.1,2.7-11.4,5.4c-4.7,3.8-7.9,9-9.3,14.9c-0.1,0.4,0,0.8,0.2,1c0.2,0.3,0.6,0.5,1,0.5h49.6c0.4,0,0.7-0.2,1-0.5c0.2-0.3,0.3-0.7,0.2-1c-0.2-0.8-0.4-1.6-0.7-2.5h22c0.4,0,0.7-0.2,1-0.5C77.3,45.3,77.4,44.9,77.3,44.5z M51.4,21.6c0-4.3,3.5-7.9,7.9-7.9s7.9,3.5,7.9,7.9c0,4.3-3.5,7.9-7.9,7.9S51.4,25.9,51.4,21.6z M16.6,14.6c0-6.7,5.5-12.2,12.2-12.2s12.2,5.5,12.2,12.2c0,6.7-5.5,12.2-12.2,12.2S16.6,21.3,16.6,14.6z M5.5,47.5c3-10.1,12.5-17.4,23.2-17.4c6.5,0,12.7,2.6,17.2,7.2c0.8,0.8,1.6,1.7,2.3,2.7c0.4,0.6,0.8,1.2,1.2,1.9c0.3,0.6,0.6,1.5,0.8,2.3H5.5z M53.1,43.6c-0.3-0.6-0.5-1.1-0.8-1.6c-0.5-0.9-1.1-1.9-1.7-2.7c-0.5-0.7-1.1-1.4-1.6-2c2.9-2.6,6.7-4,10.6-4c6.9,0,13.1,4.5,15.2,11H53.1z"/>
+            </svg>
+          </div>
+          <div class="div_footer_contact_bloc-text">
+            <div class="text-small cc-footer-arg">support à votre service</div>
+            <div class="text-xs">par messagerie et par e-mail</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
 
   <!-- ── Footer ──────────────────────────────────────────────── -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-top">
-        <div class="footer-logo">
-          <img src="images/braserochef-logo-blanc.png" alt="BraseroChef" />
-        </div>
-        <p class="footer-tagline">BraseroChef est une marque conçue en France et exploitée par une entreprise française.</p>
-        <div class="footer-payments">
-          <img src="images/payments-all-grey.png" alt="Visa, MasterCard, AmEx, PayPal" />
-        </div>
-      </div>
+  <div class="footer">
+    <div class="wrap_footer_menus">
+      <div class="grid_footer_menus cc-hidden">
 
-      <div class="footer-bottom">
-        <p class="footer-copy">&copy; 2024 BraseroChef — Heatzy SAS, 229 rue Solférino, 59000 Lille — Tous droits réservés</p>
-        <nav class="footer-links">
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a href="politique-de-confidentialite.html">Politique de Confidentialité</a>
-          <a href="cgv.html">CGV</a>
-        </nav>
+        <!-- Left: contact info -->
+        <div class="div_footer_menus_brand">
+          <div class="text_footer_menus_title">Une Question ?</div>
+          <div class="div-block-79">
+            <div class="div-block-78">
+              <img src="images/icon-chat_1icon-chat.png" loading="lazy" alt="" class="icon-contact" />
+              <div class="text-xs">Contactez-nous sur la Messagerie de notre site <span class="text-span">(bouton en bas à droite)</span></div>
+            </div>
+            <div class="div-block-78">
+              <img src="images/icon-formulaire-email_1icon-formulaire-email.png" loading="lazy" alt="" class="icon-contact" />
+              <div class="text-xs">ou en utilisant notre Formulaire de contact <a href="pages/contact.html"><span class="text-span-2">(en cliquant ici)</span></a></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: logo + tagline -->
+        <div class="div_footer_menus_brand_last">
+          <a href="#" class="link-block">
+            <img src="images/braserochef-logo-blanc.png" loading="lazy" alt="BraseroChef" class="image-25" />
+          </a>
+          <div class="text-xs cc-text-right">BraseroChef est une marque conçue en France et exploitée par une entreprise française.</div>
+        </div>
+
       </div>
     </div>
-  </footer>
 
+    <!-- Legal strip -->
+    <div class="wrap_footer_legal">
+      <div class="grid_footer_legal">
+        <div class="div_footer_legal_payements">
+          <img src="images/payments-all-grey.png" loading="lazy" alt="Visa MasterCard AmEx PayPal" class="image-23" />
+        </div>
+        <div class="div_footer_legal_links">
+          <a href="mentions-legales.html"              class="footer_link_legal">Mentions légales</a>
+          <a href="politique-de-confidentialite.html"  class="footer_link_legal">Politique de Confidentialité</a>
+          <a href="cgv.html"                           class="footer_link_legal">CGV</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Scripts ─────────────────────────────────────────────── -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menuToggle').addEventListener('click', function() {
+      document.getElementById('navMenu').classList.toggle('is-open');
+    });
+
+    // Product photo carousel
+    document.querySelectorAll('.slider-main_product').forEach(function(el) {
+      new Swiper(el.querySelector('.swiper-prod'), {
+        speed: 300,
+        loop: false,
+        autoHeight: false,
+        followFinger: true,
+        freeMode: false,
+        slidesPerView: 1,
+        spaceBetween: 0,
+        mousewheel: { forceToAxis: true },
+        keyboard: { enabled: true, onlyInViewport: true },
+        navigation: {
+          nextEl: el.querySelector('.swiper-next-prod'),
+          prevEl: el.querySelector('.swiper-prev-prod'),
+          disabledClass: 'is-disabled'
+        },
+        scrollbar: {
+          el: el.querySelector('.swiper-drag-wrapper'),
+          draggable: true,
+          dragClass: 'swiper-drag',
+          snapOnRelease: true
+        },
+        slideActiveClass: 'is-active'
+      });
+    });
+
+    // Reviews carousel
+    var reviewSwiper = document.querySelector('.slider-main_component');
+    if (reviewSwiper) {
+      new Swiper(reviewSwiper.querySelector('.swiper'), {
+        speed: 300,
+        loop: false,
+        autoHeight: false,
+        followFinger: true,
+        freeMode: false,
+        slidesPerView: 1,
+        spaceBetween: '4%',
+        mousewheel: { forceToAxis: true },
+        keyboard: { enabled: true, onlyInViewport: true },
+        breakpoints: {
+          480:  { slidesPerView: 1,  spaceBetween: '10%' },
+          768:  { slidesPerView: 2,  spaceBetween: '10%' },
+          992:  { slidesPerView: 3,  spaceBetween: '2%'  }
+        },
+        navigation: {
+          nextEl: reviewSwiper.querySelector('.swiper-next'),
+          prevEl: reviewSwiper.querySelector('.swiper-prev'),
+          disabledClass: 'is-disabled'
+        },
+        scrollbar: {
+          el: reviewSwiper.querySelector('.swiper-drag-wrapper'),
+          draggable: true,
+          dragClass: 'swiper-drag',
+          snapOnRelease: true
+        },
+        slideActiveClass: 'is-active'
+      });
+    }
+  </script>
 </body>
 </html>
